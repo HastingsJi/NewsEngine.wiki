@@ -10,4 +10,4 @@ API: newsAPI
 
 Database: redis, mongodb
 
-![](C:\Users\Hasti\Desktop\微信图片_20180204071810)
+![](https://github.com/HastingsJi/JD_Project/blob/master/flowchat.png)
