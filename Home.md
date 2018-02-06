@@ -11,3 +11,7 @@ API: newsAPI
 Database: redis, mongodb
 
 ![](https://github.com/HastingsJi/JD_Project/blob/master/flowchat.png)
+
+Future Work:
+
+Apply bloom filter to dedupe
