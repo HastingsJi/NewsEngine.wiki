@@ -6,7 +6,7 @@ There are five major components composed of the frontend part.
 The search bar is designed to accept the user's input and stored in redux for further use.
 
 * #### Date picker
-The data picker is designed for user to select the date range. The component is created using airbnb/react-dates https://github.com/airbnb/react-dates#getting-started
+The data picker is designed for user to select the date range. The component is created using airbnb/react-dates https://github.com/airbnb/react-datesd
 
 * #### pagination
 Pagination is introduced here for better user experience while reducing the load on the frontend. The component is created using https://github.com/AdeleD/react-paginate.
