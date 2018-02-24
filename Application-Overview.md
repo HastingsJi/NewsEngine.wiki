@@ -8,7 +8,19 @@ As user types in the keyword, the date range, the application searches the datab
 3. select the date range
 4. browse the content and analysis results 
 
-#### Possible Error Cases:
+
+![Alt Text](https://github.com/HastingsJi/NewsEngine/blob/master/Docs/demo.gif)
+##### Possible Error Cases:
 1. Database injection
 2. Can't find related news
 
+### System Archtecture
+![](https://github.com/HastingsJi/NewsEngine/blob/master/Docs/architecture.jpg)
+
+The Frontend part uses react as the framework and redux to store data from the search bar, data picker, and news's analysis results.
+
+The nodejs serves as a middleman to request API and receive the API response for the frontend to render. 
+
+The python backend searches the database according to the API requests and returns the corresponding news. The NLP service analyzes the selected news and attache the analysis result to the news. 
+
+Data pipeline aims to collect the news from various sources and store them into the database for further uses. 
