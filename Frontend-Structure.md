@@ -1,21 +1,19 @@
-**Technical Stack**
+### Major Components
 
-Frontend: react
+There are five major components composed of the frontend part.
 
-Backend: nodeJS, python
+* #### Search bar
+The search bar is designed to accept the user's input and stored in redux for further use.
 
-API: newsAPI 
+* #### Date picker
+The data picker is designed for user to select the date range. The component is created using airbnb/react-dates https://github.com/airbnb/react-dates#getting-started
 
-Database: redis, mongodb
+* #### pagination
+Pagination is introduced here for better user experience while reducing the load on the frontend. The component is created using https://github.com/AdeleD/react-paginate.
 
-![](https://github.com/HastingsJi/JD_Project/blob/master/flowchat.png)
+* #### News panel/ News card
+News panel is composed of many News cards which render the news with news image, title, URL, and a short description.
 
-Future Work:
-
-Apply bloom filter to dedupe
-
-Use selenium to test frontend, coverage tool to test backend and database
-
-Add user register, login function
-
-De-couple and deploy different services to AWS.
+* #### Pie chart
+Pie chart here is used to show the number and percentage of positive, neutral, and negative news. ECharts is used here. https://github.com/ecomfe/echarts
+ 
